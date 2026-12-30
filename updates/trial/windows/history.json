@@ -4,6 +4,26 @@
   "game": "FACE OFF",
   "platform": "windows",
   "status": "published",
+  "version": "0.0.3",
+  "build": 3,
+  "minimum_build": 0,
+  "title": "Trial",
+  "notes": "Harmless",
+  "published": "2026-12-30T12:02:39Z",
+  "package": {
+   "kind": "windows-setup",
+   "file": "FACE-OFF-0.0.3-windows-setup.txt",
+   "url": "https://github.com/saef66929-lgtm/FACE-OFF-Releases/releases/download/trial-windows-0.0.3-b3/FACE-OFF-0.0.3-windows-setup.txt",
+   "size": 6048,
+   "installed": 6773,
+   "sha256": "814969ee8f95b4de5640e5bcaf7f69aff040e985026bb395ce2e98a0a98f94ec"
+  }
+ },
+ {
+  "schema": 1,
+  "game": "FACE OFF",
+  "platform": "windows",
+  "status": "published",
   "version": "0.0.2",
   "build": 2,
   "minimum_build": 0,
