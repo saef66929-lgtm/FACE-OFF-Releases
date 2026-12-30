@@ -3,18 +3,18 @@
  "game": "FACE OFF",
  "platform": "android",
  "status": "published",
- "version": "0.0.1",
- "build": 1,
+ "version": "0.0.2",
+ "build": 2,
  "minimum_build": 0,
  "title": "Trial",
  "notes": "Harmless test file, not a game.",
- "published": "2026-12-30T12:01:31Z",
+ "published": "2026-12-30T12:02:14Z",
  "package": {
   "kind": "android-apk",
-  "file": "FACE-OFF-0.0.1-android-arm64.txt",
-  "url": "https://github.com/saef66929-lgtm/FACE-OFF-Releases/releases/download/trial-android-0.0.1-b1/FACE-OFF-0.0.1-android-arm64.txt",
+  "file": "FACE-OFF-0.0.2-android-arm64.txt",
+  "url": "https://github.com/saef66929-lgtm/FACE-OFF-Releases/releases/download/trial-android-0.0.2-b2/FACE-OFF-0.0.2-android-arm64.txt",
   "size": 400124,
   "installed": 448138,
-  "sha256": "b639adc3db9343ef6cf6f3a541841ef930fe9c985b199485b934fbf9329038f9"
+  "sha256": "4779f30ec2fe5182b586c1a0a90606d73ac702290b0eb79d3d6ef21048e8f37d"
  }
 }
